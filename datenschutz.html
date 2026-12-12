@@ -30,7 +30,7 @@
   <main>
     <a class="back" href="./">← AiOn</a>
     <h1>Datenschutzerklärung</h1>
-    <p class="meta">für die App AiOn (LifeOS) · Stand: 19. November 2026</p>
+    <p class="meta">für die App AiOn (LifeOS) · Stand: 12. Dezember 2026</p>
 
     <h2>1. Geltungsbereich</h2>
     <p>Diese Datenschutzerklärung gilt für die Android-App AiOn (Untertitel „LifeOS“), für die Web-App „AiOn Web App“ (Abschnitt 9) und für diese Website. AiOn ist ein privates Projekt für den Eigengebrauch und nicht öffentlich erhältlich.</p>
@@ -43,25 +43,34 @@
     <p>Die App nutzt die Anmeldung mit Google und fordert folgende Berechtigungen an:</p>
     <ul>
       <li><strong>Grundlegende Kontodaten</strong> (Name, E-Mail-Adresse, Profilbild): um anzuzeigen, mit welchem Konto die App verbunden ist.</li>
-      <li><strong>Google Drive, nur von der App angelegte Dateien</strong> (<code>drive.file</code>): Die App legt eine Tabelle für den Weinbestand sowie einen Ordner für Fotos von Weinetiketten an und liest und bearbeitet ausschließlich diese Dateien. Auf andere Dateien im Google Drive hat die App keinen Zugriff.</li>
+      <li><strong>Google Drive, nur von der App angelegte Dateien</strong> (<code>drive.file</code>): Die App legt je Modul eine eigene Tabelle und bei Bedarf Ordner für Fotos und Dateien an (zum Beispiel Etiketten, Rezeptbilder, Reiseunterlagen), dazu auf Wunsch Sicherungen als ZIP-Datei. Sie liest und bearbeitet ausschließlich diese Dateien. Auf andere Dateien im Google Drive hat die App keinen Zugriff.</li>
     </ul>
+    <p>Weitere Google-Berechtigungen fordert die App nicht an. Den Kalender liest sie nicht über Google, sondern über den Kalender des Handys (Android-Berechtigung „Kalender lesen“); Termine speichert sie nicht.</p>
 
     <h2>4. Zweck der Verarbeitung</h2>
-    <p>Die Daten werden ausschließlich verwendet, um die Funktionen der App bereitzustellen, also den Weinbestand zu speichern, anzuzeigen und auszuwerten. Es findet keine Auswertung zu Werbe- oder Analysezwecken statt.</p>
+    <p>Die Daten werden ausschließlich verwendet, um die Funktionen der App bereitzustellen. AiOn besteht aus Modulen für den eigenen Alltag: Weinkeller, Hausbar, Listen mit Wartung und Fristen, Rezepte, Lager („Wo liegt was“), Quitt (Kosten teilen), Kontakte, Reisen, Pakete und Anima (Filme, Serien, Bücher und Musik), dazu eine Tagesübersicht mit Terminen, Wetter und Hinweisen. Die Daten werden dort gespeichert, angezeigt und ausgewertet. Es findet keine Auswertung zu Werbe- oder Analysezwecken statt.</p>
 
     <h2>5. Speicherort</h2>
+    <p>AiOn folgt dem Grundsatz „Security by Design“: Jede Angabe gehört zu einer Schutzklasse, und die App speichert nur, was eine Funktion braucht.</p>
     <ul>
-      <li>Im eigenen Google Drive der angemeldeten Person.</li>
-      <li>Lokal auf dem Gerät als Zwischenspeicher, damit die App auch ohne Netz funktioniert.</li>
+      <li><strong>Offen</strong> (zum Beispiel Wein, Rezepte, Listen, Lager, Termine, Preise und Mengen) und <strong>Privat</strong> (zum Beispiel Namen, Buchungen, Kosten, Reiseunterlagen, Fristen aus der Wartung): im eigenen Google Drive der angemeldeten Person und lokal auf dem Gerät als Zwischenspeicher, damit die App auch ohne Netz funktioniert. Private Daten werden nur bewusst und einzeln freigegeben.</li>
+      <li><strong>Geheim</strong> (Passwörter und Zugangsdaten, Pass- und Ausweisnummern, Karten- und Kontonummern): nimmt die App nicht auf. Erkennt die KI so etwas, übernimmt die App es nicht.</li>
+      <li><strong>Kontakte:</strong> Die Angaben zu Personen liegen nur verschlüsselt auf dem Gerät, nicht im Google Drive.</li>
+      <li><strong>Schlüssel für Dienste</strong> (zum Beispiel für den KI-Dienst): nur verschlüsselt auf dem Gerät.</li>
     </ul>
     <p>Die App betreibt keinen eigenen Server und überträgt keine Daten an den Entwickler.</p>
 
     <h2>6. Weitergabe an Dritte</h2>
-    <p>Daten werden nicht verkauft und nicht zu Werbezwecken weitergegeben. Eine Übermittlung erfolgt nur in folgendem Fall:</p>
+    <p>Daten werden nicht verkauft und nicht zu Werbezwecken weitergegeben. Eine Übermittlung erfolgt nur in folgenden Fällen, jeweils nur mit den Angaben, die die Funktion braucht:</p>
     <ul>
-      <li><strong>Google Gemini API:</strong> Wenn die Person ein Etikett oder einen Kaufbeleg fotografiert und die Erkennung ausdrücklich startet, wird das Foto an die Gemini API von Google gesendet, um Angaben wie Weingut, Jahrgang oder Preis auszulesen. Dafür gelten die Nutzungsbedingungen und Datenschutzhinweise der Gemini API.</li>
+      <li><strong>KI-Dienst (Google Gemini API oder OpenRouter, je nach Einstellung):</strong> Wenn die Person eine KI-Funktion nutzt, etwa ein Foto oder einen Beleg erkennen lässt, etwas einspricht, eine Frage stellt oder sich eine Antwort mit natürlicher Stimme vorlesen lässt, gehen das Foto bzw. der Text an den gewählten Dienst. Für manche Fragen sucht der Dienst dabei im Internet. Private Daten gehen nur an Dienste, die laut ihren Bedingungen nicht mit ihnen trainieren. Es gelten die Nutzungsbedingungen und Datenschutzhinweise des jeweiligen Dienstes.</li>
+      <li><strong>Spracherkennung:</strong> Gesprochenes wandelt die Spracherkennung von Android in Text um, wenn möglich auf dem Gerät.</li>
+      <li><strong>Wetter (Open-Meteo):</strong> für die Vorhersage der ungefähre Standort bzw. der eingestellte Ort.</li>
+      <li><strong>Sendungsverfolgung (DHL):</strong> im Modul Pakete die Sendungsnummer, um den Status abzufragen.</li>
+      <li><strong>Wechselkurse (Frankfurter):</strong> in Quitt die Währungen, nicht die Beträge oder Namen.</li>
+      <li><strong>Film-, Buch- und Musikdaten (TMDB, MDBList, Open Library, MusicBrainz, Cover Art Archive):</strong> in Anima Titel bzw. Suchbegriffe, um Angaben, Bewertungen und Cover zu laden.</li>
     </ul>
-    <p>Google-Konto- und Drive-Daten werden nicht an die Gemini API übermittelt.</p>
+    <p>Google-Konto- und Drive-Daten werden nicht als Ganzes an diese Dienste übermittelt, sondern nur die Angaben der jeweiligen Anfrage.</p>
 
     <h2>7. Einhaltung der Google-Richtlinien</h2>
     <p>Die Nutzung und Übertragung von Informationen, die AiOn von Google-APIs erhält, an andere Apps erfolgt gemäß der <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, einschließlich der Anforderungen zur eingeschränkten Nutzung (Limited Use).</p>
@@ -69,8 +78,8 @@
     <h2>8. Zugriff widerrufen und Daten löschen</h2>
     <ul>
       <li>Der Zugriff der App auf das Google-Konto lässt sich jederzeit unter <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a> widerrufen.</li>
-      <li>Die von der App angelegten Dateien können direkt im Google Drive gelöscht werden.</li>
-      <li>Beim Deinstallieren der App werden die lokal gespeicherten Daten vom Gerät entfernt.</li>
+      <li>Die von der App angelegten Dateien, auch die Sicherungen, können direkt im Google Drive gelöscht werden.</li>
+      <li>Beim Deinstallieren der App werden die lokal gespeicherten Daten vom Gerät entfernt, auch die Kontakte und die gespeicherten Schlüssel.</li>
     </ul>
 
     <h2>9. Web-App „AiOn Web App“</h2>
